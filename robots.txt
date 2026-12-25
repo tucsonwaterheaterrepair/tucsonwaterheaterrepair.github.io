@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tucsonwaterheaterrepair.github.io/sitemap.xml
